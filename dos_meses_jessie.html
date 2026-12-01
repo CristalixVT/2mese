@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffe8f0">
+<title>Dos meses contigo, Jessie ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap');
+:root{--pink:#ff7eaa;--rose:#d94d83;--cream:#fff8f7;--ink:#70465a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 15% 10%,#fff 0 5%,transparent 30%),linear-gradient(145deg,#ffe9f0,#fff2e9 55%,#f8e6ff);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+#hearts{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+main{position:relative;z-index:1;width:min(100% - 28px,680px);margin:auto;padding:28px 0 70px}
+section{margin:22px 0;text-align:center}
+.hero{min-height:86svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:35px 10px}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:#c16b8d;font-weight:700}
+h1{font-family:Pacifico,cursive;font-size:clamp(2.5rem,12vw,4.5rem);line-height:1.16;color:#d84e85;margin:18px 0 12px;text-shadow:0 5px 20px #f7a8c755}
+.subtitle{font-size:1.02rem;line-height:1.7;max-width:420px;margin:0 auto}
+.big-heart{font-size:4rem;filter:drop-shadow(0 8px 12px #e778a555);animation:beat 1.5s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}14%{transform:scale(1.16)}28%{transform:scale(1)}42%{transform:scale(1.1)}}
+.scroll{margin-top:34px;border:1px solid #f4b5cb;background:#ffffffa8;border-radius:30px;padding:12px 19px;color:#b64c79;font-weight:700;animation:float 2.5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-7px)}}
+.glass{background:#ffffffa8;border:1px solid #fff;box-shadow:0 15px 45px #c46a8b1c,inset 0 1px #fff;border-radius:26px;padding:25px 20px;backdrop-filter:blur(14px)}
+h2{font-family:Pacifico,cursive;font-size:2rem;color:#d65388;font-weight:400;margin:0 0 12px}
+.note{font-size:.97rem;line-height:1.8;margin:0}
+.sparkle{font-size:1.4rem;letter-spacing:.4em;margin:12px}
+.btn{border:0;border-radius:999px;background:linear-gradient(135deg,#ff8db4,#e45c91);color:white;padding:14px 22px;font:700 1rem 'DM Sans';box-shadow:0 8px 20px #df669044;cursor:pointer;transition:transform .2s}
+.btn:active{transform:scale(.96)}
+.card-area{perspective:1000px;margin:20px auto 0;max-width:340px}
+.letter{width:100%;min-height:170px;border:0;background:linear-gradient(145deg,#fff4f7,#ffe0eb);border-radius:18px 18px 22px 22px;box-shadow:0 14px 30px #b95c7b25;position:relative;padding:25px 16px 18px;cursor:pointer;color:#b84f7a}
+.letter:before{content:"";position:absolute;inset:0;background:linear-gradient(32deg,transparent 49.5%,#f8bfd2 50%,transparent 50.7%),linear-gradient(-32deg,transparent 49.5%,#f8bfd2 50%,transparent 50.7%);border-radius:inherit;opacity:.7}
+.letter .front{position:relative;z-index:1}
+.seal{display:block;font-size:2.8rem;margin-bottom:9px}
+.letter-copy{display:none;text-align:left;line-height:1.85;white-space:pre-wrap;font-size:.96rem}
+.letter.open .front{display:none}.letter.open .letter-copy{display:block}
+.poem-hint{font-size:.82rem;color:#a66a81;margin:10px 0 0}
+.gift-wrap{margin:25px auto 0;display:none}
+.gift-wrap.show{display:block;animation:appear .6s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(15px) scale(.95)}to{opacity:1;transform:none}}
+.gift{position:relative;width:150px;height:120px;margin:15px auto 12px;cursor:pointer;filter:drop-shadow(0 10px 10px #b64c7930);transition:transform .25s}
+.gift:active{transform:scale(.95)}
+.gift-box{position:absolute;bottom:0;left:15px;width:120px;height:78px;background:linear-gradient(100deg,#f47ca6,#e9578d);border-radius:7px 7px 13px 13px}
+.gift-box:before{content:"";position:absolute;left:49px;top:0;width:22px;height:100%;background:#ffe5a9}
+.gift-lid{position:absolute;left:7px;top:30px;width:136px;height:25px;background:#ff9bbb;border-radius:7px;transform-origin:10% 100%;transition:transform .7s cubic-bezier(.2,.8,.2,1);z-index:2}
+.gift-lid:before{content:"";position:absolute;left:57px;top:0;width:22px;height:100%;background:#ffe5a9}
+.bow{position:absolute;top:6px;left:53px;width:44px;height:28px;z-index:3}
+.bow:before,.bow:after{content:"";position:absolute;width:25px;height:19px;border:7px solid #ffe5a9;border-radius:50% 50% 5px 50%;transform:rotate(25deg)}
+.bow:after{left:19px;transform:scaleX(-1) rotate(25deg)}
+.gift.opened .gift-lid{transform:translate(35px,-55px) rotate(28deg)}
+.gift-message{font-family:Pacifico,cursive;color:#d94d83;font-size:1.5rem;margin:12px 0}
+.art{display:none;margin:18px auto 0;max-width:100%;border-radius:20px;overflow:hidden;cursor:zoom-in;box-shadow:0 12px 30px #a34d7425}
+.art.show{display:block;animation:appear .7s ease both}
+.art img{display:block;width:100%;max-height:420px;object-fit:contain;background:#fff8fb}
+.art-placeholder{padding:28px;background:#fff7fa;border:1px dashed #eaa1bc;border-radius:18px;color:#b76a89;line-height:1.6}
+.zoom{display:none;position:fixed;inset:0;background:#321725eF;z-index:5;align-items:center;justify-content:center;padding:18px;cursor:zoom-out}
+.zoom.show{display:flex}.zoom img{max-width:100%;max-height:90svh;object-fit:contain;border-radius:12px}
+footer{text-align:center;padding:34px 0 10px;color:#b06c86;font-size:.85rem}
+footer span{font-size:1.3rem}
+@media(min-width:600px){main{padding-top:45px}.hero{min-height:75svh}.glass{padding:32px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<canvas id="hearts" aria-hidden="true"></canvas>
+<main>
+<section class="hero">
+  <div class="big-heart">♡</div>
+  <div class="eyebrow">un pequeño detalle para ti</div>
+  <h1>Felices 2 meses,<br>Jessie</h1>
+  <p class="subtitle">Dos meses de momentos, risas y cariño…<br>y qué bonito es seguir eligiéndote. ♡</p>
+  <button class="scroll" onclick="document.querySelector('#razones').scrollIntoView({behavior:'smooth'})">Hay algo para ti ↓</button>
+</section>
+
+<section id="razones" class="glass">
+  <div class="sparkle">✧ ♡ ✧</div>
+  <h2>Un rinconcito nuestro</h2>
+  <p class="note">No sé cómo explicarlo del todo, pero desde que estás conmigo los días tienen algo más bonito. Gracias por cada ratito, cada risa y por hacer que estos dos meses sean tan especiales. Esto es pequeñito, pero está hecho con muchísimo amor para ti.</p>
+  <div class="sparkle">୨୧ ⋆｡˚</div>
+  <button class="btn" onclick="sprinkleHearts()">Mándame muchos corazoncitos ♡</button>
+</section>
+
+<section class="glass">
+  <h2>Una cartita para ti</h2>
+  <p class="note">Guardé unas palabras aquí. Toca el sobre para abrirlo.</p>
+  <div class="card-area">
+    <button class="letter" id="letter" aria-expanded="false" aria-label="Abrir la carta">
+      <span class="front"><span class="seal">💌</span><strong>Para mi Jessie</strong><br><small>Toca para abrir</small></span>
+      <span class="letter-copy" id="poem">OÑAAAAA MI VIDAAAAA WENA NOSHEEEEE, ya es primero de diciembreeee y sabes lo que significa??? HMMMMMM PUES OBVIOOO MI VIDAAAAAAAA, HOY CUMPLIMOS DOOOOS MESESOTES WAAAAAAAAAAAAA sjsjjsjsjs. MI AMOOOOOR, FELICES DOS MESEEEEEES. 💗
+
+Mi vidaaaaaa, te amooooo mushiiiisimo y te amo cada día más, no puedo creer que mi amor por ti siga creciendo tanto con cada día que pasa. Es como si hubiera estado esperando algo tan bonito como lo que tenemos desde hace muchísimo tiempo, como si de alguna manera mi corazón supiera que algún día iba a encontrar a alguien como tú. En mi mente ya no hay espacio para ninguna otra cosa ni nadie que no seas tú, solo puedo pensar en ti, en nosotros y en todas las cositas bonitas que todavía nos quedan por vivir juntos.
+
+Ya dos meses mi vida, wao, DOS MESES. Dos meses llenitos de muchísimo amor, comprensión, ternura, risas, momentos bonitos y hasta de esas pequeñas cositas que quizás parecen insignificantes, pero que para mí significan muchísimo. Por cada día que pasa lo único que haces es confirmarme que eres la mujer de mis sueños, pero mucho mejor, porque tú eres real, estás aquí conmigo y puedo amarte de una manera que jamás imaginé que llegaría a experimentar.
+
+Eres esa luz que iluminó mi vida en uno de mis momentos más bajos, esa personita que llegó a conocer partes de mí que probablemente ni yo mismo sabía cómo explicar. Me conoces tanto y a un nivel tan profundo que a veces me pongo a pensar: "ella sabe todo de mí, lo bueno y lo malo, lo cuestionable, lo raro, mis pensamientos, mis inseguridades y hasta esas cositas que me cuesta expresar, y aun así... ¿ELIGE AMARME TANTO?". Y es que mi vida, no sabes lo mucho que significa para mí sentirme amado de esa manera. Pese a tantas cosas que sabes de mí, nunca me haces sentir que soy menos por ellas, no me criticas ni me haces sentir que tengo que esconder alguna parte de quien soy. Me comprendes, me das tu apoyo, me tienes paciencia y también me haces ver cuando algo está mal. Me haces sentir que puedo ser yo mismo contigo, sin tener que fingir ser alguien diferente para merecer tu cariño.
+
+Y de la misma forma, tú también me has tenido la confianza de contarme cada pedacito de tu pasado, tus malos y buenos ratos, tus experiencias que quisieras olvidar y esos momentos que guardarías para siempre. Me has permitido conocer partes de ti que no cualquiera tiene la oportunidad de conocer, y quiero que sepas que valoro muchísimo esa confianza. No solamente amo a la Jessie que sonríe, que se emociona y que me hace reír, también amo a esa Jessie que tiene días difíciles, que se preocupa, que se cansa, que tiene sus propias inseguridades y que a veces necesita un poquito de cariño extra. Amo cada pedacito de ti, cada pequeña cosita que hace que tú seas TÚ. No quiero conocer solamente tus mejores momentos, quiero acompañarte también en los días en los que las cosas no salgan tan bien. Quiero que siempre tengas a alguien con quien puedas descansar, desahogarte, reírte de cualquier tontería y sentirte querida sin tener que pedirlo.
+
+Mi niña, mi Jessie... No puedo describir con palabras simples lo feliz que me haces, lo muy muy MUUUUY CONTENTO que me pone ser tu novio. Eres alguien tan hermosa, tan tierna y tan divina que de verdad no encuentro suficientes palabras para describir lo bella que me pareces. Tú y solamente tú haces que mi corazón se ablande y caiga rendido a tus pies. Amo cada parte de tu bello rostro, eres tan radiante, tan bella, tan guapa, tan preciosa, hermosa, divina, espléndida, espectacular, gloriosa, infinitamente GUAPA MI NIÑAAAAA.
+
+Solo puedo pensar en tu carita tan linda, con esa sonrisa que me hace reíííír y sentirme tan feliiiz, esos ojitos tan brillantes como dos estrellas y tus mejillas tan suaves como unos bombones wawawawawa. Y ni hablar de tu voz, FUUUAAAAA, juro por mi vida que podría escucharte día y noche sin parar por el resto de mi vida. Tu voz es de las cositas más lindas que existen en mi mundo, podría estar escuchándote hablar de cualquier cosa, incluso de las cosas más tontas del universo, y seguiría siendo mi sonido favorito. Es que hasta cuando no estamos haciendo absolutamente nada, simplemente estar contigo se siente como el mejor plan del mundo.
+
+Realmente no puedo encontrar más palabras bonitas para decirte lo mucho que te amo. Estoy perdidamente enamorado de ti mi vida, y estoy muy feliz de poder compartir mi vida con alguien tan maravillosa como tú. Mentiría si te digo que solamente me enamoré por cómo eres, porque realmente también me gustas DEMASIADOOOO por cómo te ves. A mis ojos tú eres la princesa más bella, aunque no estés maquillada, aunque no estés arreglada o aunque tengas el cabello todo despeinadito. Para mí siempre vas a ser mi princesa, mi niña preciosa y la mujer más hermosa de mi mundo. No necesitas hacer absolutamente nada para verte bonita ante mis ojos, porque simplemente siendo tú ya eres todo lo que podría desear.
+
+Y sabes qué es lo que más me emociona de todo esto??? Que todavía nos falta tantísimo por vivir. Apenas llevamos dos meses y ya tengo tantas ganas de compartir contigo miles y miles de experiencias. Quiero nuestros mesversarios en persona, quiero abrazarte mientras te digo cuánto te amo, quiero darte besitos en la frente, tomarte de la manita, hacerte cariñitos, verte sonreír cerquita de mí y poder mirarte a los ojitos mientras te digo lo mucho que significas para mí. Quiero esos días normales en los que simplemente despertemos juntos, hagamos cualquier cosita, nos molestemos de broma y terminemos riéndonos por cualquier tontería. Porque no solamente quiero los momentos especiales contigo, también quiero compartir esas pequeñas cosas de la vida que se vuelven especiales simplemente porque estás tú.
+
+No falta mucho para que podamos celebrar nuestros mesversarios en persona jsjsjsjs, y de verdad que no tienes idea de lo emocionado que estoy por eso. Gracias a ti, mi vida, y a todo tu esfuerzo, ese sueño que tantas veces hemos imaginado poquito a poquito se está convirtiendo en realidad. Sé que no ha sido fácil y que también has tenido que esforzarte muchísimo para que podamos estar juntitos, y quiero que sepas que no doy por sentado absolutamente nada de lo que haces por nosotros. Gracias por esforzarte tanto en el trabajo, por apoyarme y por hacer tantas cositas para que yo pueda irme allá contigo. De verdad, mi amor, lo valoro muchísimo.
+
+Te prometo que una vez esté allá voy a poner de mi parte con el mismo amor, esfuerzo y dedicación. Quiero trabajar, salir adelante contigo, apoyarte en todo lo que pueda y construir poquito a poquito esa vida que tanto hemos imaginado. No quiero que todo el esfuerzo recaiga sobre ti, quiero que seamos un equipo, que podamos apoyarnos cuando alguno esté cansadito y celebrar juntos cada pequeño logro que consigamos. Quiero que algún día podamos mirar hacia atrás y decir "wao, mira todo lo que conseguimos juntitos", y sentirnos orgullosos de nunca haber dejado de intentarlo.
+
+Mi niña, gracias por elegirme, por quererme, por conocerme tal y como soy y aun así tomar mi manita para caminar juntitos. Gracias por cada llamada, cada mensajito, cada risa, cada palabra bonita, cada muestra de cariño y cada pequeño momento que me has regalado. Quizás no siempre encuentre la manera perfecta de expresarte todo lo que siento, pero quiero que nunca dudes de lo importante que eres para mí. Quiero seguir aprendiendo de ti, seguir conociéndote, seguir enamorándome de tus pequeñas manías y descubrir cada día algo nuevo que me haga pensar "AAAAA, CÓMO AMO A ESTA MUJER".
+
+Estoy muy orgulloso de ti, de la personita que eres y de todo lo que haces. Espero poder hacerte sentir tan amada, comprendida y acompañada como tú me haces sentir a mí. Quiero ser ese lugarcito seguro al que puedas acudir cuando necesites cariño, tranquilidad o simplemente alguien que te escuche hablar de cualquier cosita. Siempre voy a querer verte feliz, mi amor, y hacer todo lo que esté en mis manos para que nunca te falten motivos para sonreír.
+
+Te amo muchísimo mi vida, muchísimo más de lo que estas palabritas pueden expresar. Este es nuestro segundo mes, pero yo quiero que sea solamente el comienzo de una historia larguíííísima, llena de amor, aventuras, abrazos, besitos, risas y muchísimos recuerdos que todavía nos faltan crear.
+
+Gracias por ser tú, mi Jessie. Gracias por existir y por permitirme ser parte de tu vida. No sabes lo feliz que me hace poder llamarte MI NOVIAAAAA.
+
+ESTE ES EL SEGUNDO MES DE TODA UNA VIDA POR DELANTEEEEEE.
+
+WAAAAAAAAAAAAAAAAAAAAA MUAACK MUAACK MUAACKKKKKK.
+
+FELICES DOS MESEEEEEEES MI VIDAAAAAA, TE AMOOOOOOOOOOO. 💗💗💗 ♡
+</span>
+    </button>
+  </div>
+  <p class="poem-hint">Con todo mi cariño, para ti.</p>
+
+  <div class="gift-wrap" id="giftWrap">
+    <p class="note">Y todavía hay una cosita más…</p>
+    <div class="gift" id="gift" role="button" tabindex="0" aria-label="Abrir regalo">
+      <div class="gift-lid"></div><div class="bow"></div><div class="gift-box"></div>
+    </div>
+    <button class="btn" id="giftButton">Abrir mi regalito 🎁</button>
+    <div id="reveal" hidden>
+      <p class="gift-message">te amo muuucho mi vida ♡</p>
+      <div class="art" id="art">
+        <img src="dibujo.png" alt="Un dibujo hecho para Jessie">
+      </div>
+      <div class="art-placeholder" id="placeholder">♡ Aquí aparecerá tu dibujo.<br>Guárdalo en la misma carpeta que este archivo con el nombre <b>dibujo.png</b>.</div>
+      <p class="poem-hint">Toca el dibujo para verlo más grandecito ♡</p>
+    </div>
+  </div>
+</section>
+<footer>Hecho con amor, solo para ti, Jessie <span>♡</span></footer>
+</main>
+<div class="zoom" id="zoom" role="button" aria-label="Cerrar imagen ampliada"><img src="dibujo.png" alt="Dibujo ampliado"></div>
+<script>
+// Corazones flotantes en canvas: animación ligera, adaptable a pantallas pequeñas.
+const canvas=document.getElementById('hearts'),ctx=canvas.getContext('2d');
+let w,h,dpr,particles=[];
+function resize(){dpr=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0)}
+function heart(x,y,s,a,rot){ctx.save();ctx.translate(x,y);ctx.rotate(rot);ctx.globalAlpha=a;ctx.fillStyle='#f27da6';ctx.beginPath();ctx.moveTo(0,s*.35);ctx.bezierCurveTo(-s*.9,-s*.15,-s*.45,-s*.85,0,-s*.38);ctx.bezierCurveTo(s*.45,-s*.85,s*.9,-s*.15,0,s*.35);ctx.fill();ctx.restore()}
+function addHeart(x=Math.random()*w,y=h+20){particles.push({x,y,s:5+Math.random()*10,v:.35+Math.random()*.8,drift:(Math.random()-.5)*.5,a:.2+Math.random()*.45,rot:(Math.random()-.5)*.5})}
+function animate(){ctx.clearRect(0,0,w,h);if(particles.length<34&&Math.random()<.35)addHeart();for(let i=particles.length-1;i>=0;i--){let p=particles[i];p.y-=p.v;p.x+=p.drift+Math.sin(p.y/35)*.25;heart(p.x,p.y,p.s,p.a,p.rot);if(p.y<-30)particles.splice(i,1)}requestAnimationFrame(animate)}
+resize();addEventListener('resize',resize);animate();
+function sprinkleHearts(){for(let i=0;i<22;i++)addHeart(Math.random()*w,h*.65+Math.random()*h*.3)}
+const letter=document.getElementById('letter'),giftWrap=document.getElementById('giftWrap');
+letter.addEventListener('click',()=>{letter.classList.add('open');letter.setAttribute('aria-expanded','true');giftWrap.classList.add('show');setTimeout(()=>giftWrap.scrollIntoView({behavior:'smooth',block:'center'}),350)});
+const gift=document.getElementById('gift'),giftButton=document.getElementById('giftButton'),reveal=document.getElementById('reveal');
+function openGift(){if(gift.classList.contains('opened'))return;gift.classList.add('opened');giftButton.disabled=true;giftButton.textContent='♡';setTimeout(()=>{reveal.hidden=false;document.getElementById('art').classList.add('show');document.getElementById('placeholder').style.display='none';sprinkleHearts()},650)}
+gift.addEventListener('click',openGift);gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});giftButton.addEventListener('click',openGift);
+const art=document.getElementById('art'),zoom=document.getElementById('zoom');
+art.addEventListener('click',()=>zoom.classList.add('show'));zoom.addEventListener('click',()=>zoom.classList.remove('show'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')zoom.classList.remove('show')});
+// Si aún no existe dibujo.png, muestra el recuadro de ayuda en lugar de una imagen rota.
+const img=art.querySelector('img'),zoomImg=zoom.querySelector('img');
+img.addEventListener('error',()=>{art.style.display='none';document.getElementById('placeholder').style.display='block'});
+img.addEventListener('load',()=>{zoomImg.src=img.src});
+</script>
+</body>
+</html>
